@@ -56,7 +56,31 @@ In 1887, Oscar Wilde was appointed as editor of The Lady’s World. A magazine w
 ##### "February Fashions" by Mrs Johnstone, pp. 185-188.
 ##### "February Fashions" by Violette, pp.188-192. 
 #### March, 1888
+##### "Apropos of a Dinner" by Ouida, pp.193-194.
+##### "Lace-Making in Ireland" by H.E. Keane, pp.195-199.
+##### "Swiss Goblins" by Evelyn Martinengo-Cesaresco, pp.199-201.
+##### "Culture versus Cookery" by Harriette Brooke Davies, pp.202-204.
+##### "'Les Premières': 'First Nights' in Paris" by Sophie de Maucroix, pp.205-210.
+##### "The Truth about Clement Ker" by George Fleming (Julia Constance Fletcher), pp.211-218.
+##### "Rest" (Poem) by Constance Naden, p.218.
+##### "A City of Memories" by A.R. Bramston and A. C. Leroy, pp.219-225.
+##### "From Her" by Lady Lindsay, pp.225-229.
+##### "Literary and Other Notes" by the Editor, pp.229-232.
+##### "March Fashions: London" by Mrs Johnstone, pp. 233-236.
+##### "March Fashions: Paris" by Violette, pp.236-240.
 #### April, 1888
+##### "Nursing as a Profession for Women" by Helena, pp. 241-244.
+##### "'Carmen Sylva,' the Poet-Queen" by Emma B. Mawer, pp. 245-249.
+##### "The Drama in Relation to Art" by Juliet Pollock, pp.249-252.
+##### "The Children of a Great City – II." By Mary Jeune, pp.253-258.
+##### "The Truth about Clement Ker" by George Fleming (Julia Constance Fletcher), pp.259-265.
+##### "Triolets" (Poem) by Edythe H. Cross, p.265.
+##### "Summer Days in Brittany" by C. Fairlie Cuningham, pp.266-270.
+##### "Sybil’s Dilemma" by Julia, Lady Jersey, pp.271-273.
+##### "The Pictures of Sappho" by Jane E. Harrison, pp.274-278.
+##### "'People’s Kitchens' in Berlin" by Dorothea Roberts, pp.278-280.
+##### "April Fashions: London" by Mrs Johnstone, pp. 281-284.
+##### "April Fashions: Paris" by Violette, pp. 285-288.
 #### May, 1888
 #### June, 1888
 #### July, 1888
