@@ -1,6 +1,6 @@
 # _The Woman's World_ Archive
 ## About the Project: 
-This project aims to create a digital archive for _The Woman's World_ magazine during the time of Oscar Wilde's editorship. Since most online editions of this magazine are not as meticulously organised, with articles having the wrong dates or being overall difficult to access, this archive intends to offer an alternative. _The Woman's World_ can offer a fruitful database for the analysis of women's writing during the Victorian period, since most of the articles were written by women, under their official names. 
+This project aims to create a digital archive for _The Woman's World_ magazine during the time of Oscar Wilde's editorship. Since most online editions of this magazine are unorganised, with articles having the wrong dates or being overall difficult to access, this archive intends to offer an alternative. _The Woman's World_ can offer a fruitful database for the analysis of women's writing during the Victorian period, since most of the articles were written by women, under their official names. 
 ## _The Woman's World_ edited by Oscar Wilde: 
 In 1887, Oscar Wilde was appointed as editor of The Lady’s World. A magazine which, at the time, as Wilde called it, used to be “a very vulgar, trivial, and stupid production, with its silly gossip about silly people, and its social inanities" (Hart-Davis 205). With him taking over the editorship, he intended to turn this around and change it into an “organ for the expression of women's opinions on all subjects of literature, art, and modern life” as well as “a magazine that men could read with pleasure and consider it a privilege to contribute to” (Hart-Davis 195). This shift was marked by the magazine changing its name to The Woman’s World. Wilde, as editor, meant that the magazine would undergo a complete reformation and be a medium where women, during a time when they were marginalised in society, could express themselves and have a public voice during times when this was not really accessible. This not only meant that women had liberty in writing and publishing but also that they had access to more serious journalism where they could write with their official names rather than having to hide under pen names.
 ### _The Woman's World_: 
@@ -20,10 +20,41 @@ In 1887, Oscar Wilde was appointed as editor of The Lady’s World. A magazine w
 ##### "November Fashions: Paris" by Violette, pp.46-48.
 #### December, 1887
 ##### "Miss Anderson in the 'Winter’s Tale'" by the Author of “John Halifax Gentleman”, pp.49-53.
-##### 
+##### "The Fallacy of the Superiority of Man" by Laura M’Laren, pp.54-59.
+##### "A Treatise on Hoops" by S. William Beck, pp.59-64.
+##### "La Californie" (Poem) by A.Mary F. Robinson, p. 64.
+##### "The Truth about Clement Ker" by George Fleming (Julia Constance Fletcher), pp.65-71.
+##### "At Royat" by R.M.Praed, pp.71-78.
+##### "The Ministering Children’s League" by M.J.Meath, pp.78-80.
+##### "Literary and other Notes" by the Editor, pp.81-85.
+##### "December Fashions: London" by Mrs. Johnstone, pp.86-89.
+##### "December Fashions: Paris" by Violette, pp.90-94. 
+##### "Japanese Art Wares" by unknown, pp.94-96.
 ### 1888
 #### January, 1888
+##### "Historic Women" by Lady Wilde, pp.97-99.
+##### "Kirby Hall" by Constance Howard, pp.99-105.
+##### "Medicine as a Profession for Women" by Mary A. Marshall, M.D., pp.105-110.
+##### "The Author of 'John Halifax, Gentleman'" by Elizabeth A. Sharp, pp.110-114.
+##### "The Truth about Clement Ker" by George Fleming (Julia Constance Fletcher), pp.115-120.
+##### "Greek Plays at the Universities" by a Graduate at Girton, pp.121-128.
+##### "Alexandra College, Dublin" by M.C. Ferguson, pp.129-131. 
+##### "Literary and Other Notes" by the Editor, pp.132-136.
+##### "January Fashions: London" by Mrs Johnstone, pp.137-140.
+##### "January Fashions: Paris" by Violette, pp.141-144.
 #### February, 1888
+##### "The Lost" by Olive Schreiner, pp.145-146.
+##### "The Hermitage: An Episode in the Life of Jean Jacques Rousseau" by Frederika Macdonald, pp.146-153.
+##### "Our Girl Workers" by Theresa Shrewsbury, pp.154-155.
+##### "A 'Callander' Month in Scotland" by Katie Magnus, pp.156-160.
+##### "The Truth about Clement Ker" by George Fleming (Julia Constance Fletcher), pp.161-168.
+##### "The Christian Women of Turkey" by Lucy M. J. Garnett, pp.168-173.
+##### "Emigration" by Ellen Joyce, pp.173-176.
+##### "Legend of the Blush Roses" (Poem) by Beatrice Crane, p.23.
+##### "The Poetry of Christina Rossetti" by Amy Levy, pp.178-180.
+##### "Literary and Other Notes" by the Editor, pp. 180-184.
+##### "February Fashions" by Mrs Johnstone, pp. 185-188.
+##### "February Fashions" by Violette, pp.188-192. 
 #### March, 1888
 #### April, 1888
 #### May, 1888
