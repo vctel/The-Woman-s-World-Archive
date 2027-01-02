@@ -178,8 +178,21 @@ In 1887, Oscar Wilde was appointed as editor of The Lady’s World. A magazine w
 ##### "A Girton for Housewives" by Fanny Hertz, pp.46-47.
 ##### "Head-Dressing" by B. De Montcy Morrell, pp.48-52.
 ##### "A Fascinating Book." A Note by the Editor, pp.53-56.
-
 #### December, 1888
+##### "How to Copy the Designs of Ancient Needlework" by Ellen T. Masters, pp.59-63.
+##### "Another Voice from the East End" by H. Brooke Davies, pp.64-66.
+##### "In the Franciacorta" by Evelyn Martinengo-Cesaresco, pp.67-72.
+##### "Christmas Roses" (Poem) by E. Nesbit, p.72.
+##### "December Fashions: London" by Mrs Johnstone, pp.73-77.
+##### "December Fashions: Paris" by Violette, pp. 78-81.
+##### "Music as a Profession for Women" by Annie Glen, pp.82-85.
+##### "Gloves: Old and New" by S. William Beck, pp.86-89.
+##### "My Great-Grandmother’s Jewels: A Ghost Story Founded on Fact" by Laura Hampton, pp.90-95.
+##### "The Shepherd" (Poem) by Dorothy Hollins, p.95.
+##### "Madame de Maintenon" by Emily A. R. Shand-Harvey, pp.96-99.
+##### "The American Girl in Fiction" by Charlotte Stewart, pp.100-103.
+##### "Fancy Dresses for Children" by Ardern Holt, pp.103-107.
+##### "A Note on Some Modern Poets" by the Editor, pp.108-112.
 ### 1889
 #### January, 1889
 #### February, 1889
