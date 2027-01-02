@@ -82,6 +82,16 @@ In 1887, Oscar Wilde was appointed as editor of The Lady’s World. A magazine w
 ##### "April Fashions: London" by Mrs Johnstone, pp. 281-284.
 ##### "April Fashions: Paris" by Violette, pp. 285-288.
 #### May, 1888
+##### "The Uses of a Drawing-Room" by Henrietta O. Barnett, pp. 289-292.
+##### "Records of a Fallen Dynasty" by Mary Montgomerie Singleton (“Violet Fane”), pp.293-299.
+##### "Something about Needle-Women" by Clementina Black, pp.300-304.
+##### "Dublin Castle" by Rosa Mulholland, pp.304-309.
+##### "The Truth about Clement Ker" by George Fleming (Julia Constance Fletcher), pp. 310-315.
+##### "Modern Greek Poets" by E.M. Edmonds, pp.315-322.
+##### "St. George the Chevalier" by the late Dr. Anna Kingsford, M.D., pp.322-325.
+##### "Smocking" by E.T. Master, pp.325-328.
+##### "May Fashions: London" by Mrs Johnstone, pp.329-332.
+##### "May Fashions: Paris" by Violette, pp.333-336.
 #### June, 1888
 #### July, 1888
 #### August, 1888
