@@ -93,6 +93,19 @@ In 1887, Oscar Wilde was appointed as editor of The Lady’s World. A magazine w
 ##### "May Fashions: London" by Mrs Johnstone, pp.329-332.
 ##### "May Fashions: Paris" by Violette, pp.333-336.
 #### June, 1888
+##### "Woman and Democracy" by Julia Wedgwood, pp.337-340.
+##### "The Women Benefactors of Oxford" by W.L. Courtney, pp.341-345.
+##### "Some Recollections of Cobden" by Dorothy Nevill, pp.346-351.
+##### "Marie Bashkirtseff, the Russian Painter" by Mathilde Blind, pp. 351-256.
+##### "The Truth about Clement Ker" by George Fleming (Julia Constance Fletcher), pp.357-363.
+##### "A Roman Love-Song" (Rhymed Sestina) by Dorothy F. Blomfield, p.363.
+##### "Women and Club Life" by Amy Levy, pp.364-367.
+##### "Love’s Absolution; or, an Episode of London Life" by Virginia Sandars, pp.368-371.
+##### "A Woman’s Thoughts upon English Ballad-Singers and English Ballad-Singing" by Wilhelmina Munster, pp.372-374.
+##### "The Society of Lady Dressmakers" by B.A. Cookson-Crackanthorpe, p. 374.
+##### "The Endowment of the Daughter" by Emily Faithfull, pp.375-376.
+##### "June Fashions: London" by Mrs Johnstone, pp.377-380.
+##### "June Fashions: Paris" by Violette, pp. 381-384.
 #### July, 1888
 #### August, 1888
 #### September, 1888
