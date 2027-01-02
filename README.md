@@ -107,6 +107,18 @@ In 1887, Oscar Wilde was appointed as editor of The Lady’s World. A magazine w
 ##### "June Fashions: London" by Mrs Johnstone, pp.377-380.
 ##### "June Fashions: Paris" by Violette, pp. 381-384.
 #### July, 1888
+##### "Decebal’s Daughter" by Carmen Sylva, pp.385-389.
+##### "A Lady in Ancient Egypt" by Helen Mary Tirard, pp.390-395.
+##### "Some Irish Industries: I. – The Pope Weavers of Dublin" by Charlotte O’Conor-Eccles, pp.396-399.
+##### "Some Irish Industries: II. – The Knitters of the Rosses" by Dorothea Roberts, pp. 400-405. 
+##### "The Truth about Clement Ker" by Georg Fleming (Julia Constance Fletcher), pp.406-412.
+##### "Flowers from the South" (Poem) by Elizabeth Rachel Chapman, p. 412.
+##### "Children’s Dress in this Country" by Constance Wilde, pp.413-417.
+##### "A Plea of the Indifferent" by M.R. Lacey, pp. 417-418.
+##### "The Home Arts and Industries Association" by M.C. Wentworth, pp. 418-422.
+##### "The Working Ladies’ Guild" by Mary C. Tabor, pp. 423-424.
+##### "July Fashions: London" by Mrs Johnstone, pp. 425-428.
+##### "July Fashions: Paris" by Violette, pp.429-432.
 #### August, 1888
 #### September, 1888
 #### October, 1888
