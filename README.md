@@ -120,6 +120,19 @@ In 1887, Oscar Wilde was appointed as editor of The Lady’s World. A magazine w
 ##### "July Fashions: London" by Mrs Johnstone, pp. 425-428.
 ##### "July Fashions: Paris" by Violette, pp.429-432.
 #### August, 1888
+##### "Social Scares" by Mabel Sharman Crawford, pp. 433-436.
+##### "An Old-Fashioned Irish Town" by Fanny W. Currey, pp.437-440.
+##### "Le Monde où l’on Dîne" by Emilie Lebour-Fawsett, pp.440-443.
+##### "Josephine Beauharnais" by F. Mabel Robinson, pp. 443-447.
+##### "The Truth about Clement Ker" by George Fleming (Julia Constance Fletcher), pp.448-452.
+##### "The Mer-Baby" by Violet Fane, p.453.
+##### "Marie Bashkirtseff, the Russian Painter – II." By Mathilde Blind, pp. 454-457.
+##### "Women in Germany" by Louise S. Bevington, pp. 458-460.
+##### "Vassar" by J.D. Hunting, pp. 461-466.
+##### "Murder – or Mercy? A Story of To-Day" by E. Hepworth Dixon, pp.466-469.
+##### "Wedding Presents, Past and Present" by B. de M. Morrell, pp. 470-472.
+##### "August Fashions: London" by Mrs Johnstone, pp.473-476.
+##### "August Fashions: Paris" by Violette, p. 477-480.
 #### September, 1888
 #### October, 1888
 #### November, 1888
