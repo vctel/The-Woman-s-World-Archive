@@ -134,6 +134,20 @@ In 1887, Oscar Wilde was appointed as editor of The Lady’s World. A magazine w
 ##### "August Fashions: London" by Mrs Johnstone, pp.473-476.
 ##### "August Fashions: Paris" by Violette, p. 477-480.
 #### September, 1888
+##### "The Streets of London" by Ouida, pp.481-484.
+##### "Tapestry-Weaving" by Alan S. Cole, pp.485-490.
+##### "The Child-Players of the Elizabethan Age" by Amy Strachey, pp. 490-494.
+##### "A Walk through the Marais" by Mary Robinson, pp.495-499.
+##### "Charity" (Poem) by Arthur Symons, p.499.
+##### "The Truth about Clement Ker" by George Fleming (Julia Constance Fletcher), pp.500-505.
+##### "History of the Bonnets of Queen Victoria’s Reign" by Isabel Cooper-Oakley (Madame Isabel), p.506.
+##### "Hurry by Isabel Cooper-Oakley" (Madame Isabel), pp. 507-509.
+##### "Playgrounds and Open Spaces" by Blanche Medhurst, pp.510-512.
+##### "A Queen’s Thoughts" (Poem) by Carmen Sylva, p.512.
+##### "Roman Women at the Beginning of the Empire" by A.W. Richardson, pp.513-517.
+##### "New and Popular Artistic Needlework" by E.T. Master, pp.518-520.
+##### "September Fashions: London" by Mrs Johnstone, pp.521-524.
+##### "September Fashions: Paris" by Violette, pp.525-528.
 #### October, 1888
 #### November, 1888
 #### December, 1888
