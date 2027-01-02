@@ -149,7 +149,36 @@ In 1887, Oscar Wilde was appointed as editor of The Lady’s World. A magazine w
 ##### "September Fashions: London" by Mrs Johnstone, pp.521-524.
 ##### "September Fashions: Paris" by Violette, pp.525-528.
 #### October, 1888
+##### "The Fallacy of the Equality of Woman" by Lucy M.J.Garnett, pp.529-531.
+##### "A Pompeian Lady" by Edith Marget, pp.532-537.
+##### "Elementary School Teaching as a Profession" by Edith Simcox, pp.537-542.
+##### "A View near Taranto" (Poem) by Janet Ross, p.542.
+##### "A Walk Through the Marais. – II." By A. Mary. F. Robinson, pp.543-546.
+##### "The Truth about Clement Ker" by George Fleming (Julia Constance Fletcher), pp.547-549.
+##### "The Lace-Makers of Le Puy" by E. Betham-Edwards, pp. 550-554.
+##### "The Modern Dressmaker" by J.E. Davis, pp. 555-556.
+##### "A Woman’s Friendship: Mary Stuart and Mary Seton" by Florence Fenwick-Miller, pp.557-562.
+##### "Other Women in Germany by A German Woman" by Hulda Friedrichs, pp. 563-564.
+##### "October Fashions: London" by Mrs Johnstone, pp. 565-568.
+##### "October Fashions: Paris" by Violette, 569-572.
 #### November, 1888
+##### "A Dream of Wild Bees" by Olive Schreiner (Ralph Iron), pp.3-4.
+##### "Shopping in London" by A.E.F. Eliot-James, pp.5-8.
+##### "Woman’s Suffrage" by Millicent Garret Fawcett, pp.9-12.
+##### "An Autumn Moonlight (Poem) by Esther Walker, p.12.
+##### "Guy de Maupassant" by Blanche Roosevelt, pp.13-16.
+##### "November Fashions: London" by Mrs Johnstone, pp.17-21.
+##### "November Fashions: Paris" by Violette, pp.22-25.
+##### "Irish Peasant Tales" by Lady Wilde, pp.26-31.
+##### "Birds of Passage" by Graham R. Tomson, p.31.
+##### "A Visit to a South African Ostrich Farm" by Bessie Wood, pp.32-35.
+##### "Feather Fans and Others" by unknown, pp.36-38.
+##### "The Man with the Broken Arm" by Stephen Coleridge, pp.38-40.
+##### "On Embroided and Embroidering Books" by A.C. Bickley, pp.41-45.
+##### "A Girton for Housewives" by Fanny Hertz, pp.46-47.
+##### "Head-Dressing" by B. De Montcy Morrell, pp.48-52.
+##### "A Fascinating Book." A Note by the Editor, pp.53-56.
+
 #### December, 1888
 ### 1889
 #### January, 1889
